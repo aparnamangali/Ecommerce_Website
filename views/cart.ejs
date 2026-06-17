@@ -1,0 +1,18 @@
+<h1>Your Cart</h1>
+
+<a href="/">Home</a>
+<hr>
+
+<% if(cart.length === 0){ %>
+<p>Cart is empty</p>
+<% } %>
+
+<% cart.forEach(item => { %>
+<div>
+    <h3><%= item.name %></h3>
+    <p>₹<%= item.price %></p>
+</div>
+<hr>
+<% }) %>
+
+<a href="/checkout">Checkout</a>

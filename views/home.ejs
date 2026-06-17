@@ -1,0 +1,17 @@
+<h1>Products</h1>
+
+<a href="/cart">Go to Cart</a>
+<hr>
+
+<% products.forEach(p => { %>
+<div>
+    <h3><%= p.name %></h3>
+    <p>₹<%= p.price %></p>
+
+    <form method="POST" action="/add-to-cart">
+        <input type="hidden" name="id" value="<%= p.id %>">
+        <button>Add to Cart</button>
+    </form>
+</div>
+<hr>
+<% }) %>
